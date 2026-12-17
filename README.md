@@ -18,3 +18,6 @@ Photon Game Jam 2024に参加した作品です。
 - Photon Fusion2
 - Photon Chat
 - Photon Voice 
+
+## 관련 링크 / 関連リンク
+- [게임조선 - 2024 포톤 게임잼 관련 기사 / Photon Game Jam 2024 関連記事](https://www.gamechosun.co.kr/webzine/article/view.php?no=209330)
